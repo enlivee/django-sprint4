@@ -2,7 +2,7 @@ from django.contrib import admin
 from django.contrib.auth.models import Group
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 
-from .models import Category, Location, Post, User
+from .models import Category, Comment, Location, Post, User
 
 admin.site.unregister(User)
 
@@ -70,7 +70,7 @@ class LocationAdmin(admin.ModelAdmin):
 # Можно лучше:
 # Так же можно рассказать, как убрать раздел групп, из админки,
 # нужно импортировать её и выполнить следующий код:
-admin.site.unregister(Group)
+admin.site.register(Comment)
 
 # Можно лучше:
 # Можно написать полноценные классы ModelAdmin.
